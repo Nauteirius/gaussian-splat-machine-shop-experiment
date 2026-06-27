@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2340765981268358402
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 870553752480573192, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.82
+      objectReference: {fileID: 0}
+    - target: {fileID: 870553752480573192, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.82
+      objectReference: {fileID: 0}
+    - target: {fileID: 870553752480573192, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2.82
+      objectReference: {fileID: 0}
+    - target: {fileID: 870553752480573192, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.892
+      objectReference: {fileID: 0}
+    - target: {fileID: 3524159360128235066, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: prefabType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3524159360128235066, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: replayIdentity.id
+      value: 25241
+      objectReference: {fileID: 0}
+    - target: {fileID: 3524159360128235066, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: runtimeComponents.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3524159360128235066, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: runtimeComponents.Array.data[0]
+      value: 
+      objectReference: {fileID: 5970028170843696807}
+    - target: {fileID: 4864738754281076584, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_Asset
+      value: 
+      objectReference: {fileID: 11400000, guid: 21779080d0d5b2c409c03bae631862cd, type: 2}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7524673890722474968, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8261254006251658149, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: replayIdentity.id
+      value: 5196
+      objectReference: {fileID: 0}
+    - target: {fileID: 8991692039120309413, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+      propertyPath: m_Name
+      value: PlaceableMachine ManualLathe Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+--- !u!114 &5970028170843696807 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8261254006251658149, guid: c2c06c592f6d7ac419180d49fd5e5b6e, type: 3}
+  m_PrefabInstance: {fileID: 2340765981268358402}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e217b129e477c1b45bcb5e4396dd7680, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

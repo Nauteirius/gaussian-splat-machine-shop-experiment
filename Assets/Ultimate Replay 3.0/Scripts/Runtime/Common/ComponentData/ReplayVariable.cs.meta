@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 96811ce0cef6e9e459c424ea3767d050
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/Common/ComponentData/ReplayVariable.cs
+  uploadId: 780637

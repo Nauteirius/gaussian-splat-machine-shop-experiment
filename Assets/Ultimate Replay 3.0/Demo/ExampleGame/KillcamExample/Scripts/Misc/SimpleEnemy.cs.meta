@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: bfa66d29d940bdf46a5d6d6834c7d57b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Scripts/Misc/SimpleEnemy.cs
+  uploadId: 780637

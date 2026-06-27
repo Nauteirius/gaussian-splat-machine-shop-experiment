@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e2389be806e3b854d9d8c9fae8507281
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/GhostCarExample/Scripts/CarFollowCam.cs
+  uploadId: 780637

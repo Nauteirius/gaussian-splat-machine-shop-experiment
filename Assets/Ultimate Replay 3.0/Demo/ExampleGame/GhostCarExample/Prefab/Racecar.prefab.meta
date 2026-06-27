@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d9ad9a5d01e2f644f9ef2761b6b01abc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/GhostCarExample/Prefab/Racecar.prefab
+  uploadId: 780637

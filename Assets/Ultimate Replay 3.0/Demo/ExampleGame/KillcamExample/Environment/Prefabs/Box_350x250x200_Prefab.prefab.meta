@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7b846d8f536f007498c941069487ce81
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Environment/Prefabs/Box_350x250x200_Prefab.prefab
+  uploadId: 780637

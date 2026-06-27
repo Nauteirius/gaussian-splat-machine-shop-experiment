@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7c1c7923dfd6284429bf9e0bb6d1f478
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/Lifecycle/ReplayObjectCustomLifecycleProvider.cs
+  uploadId: 780637

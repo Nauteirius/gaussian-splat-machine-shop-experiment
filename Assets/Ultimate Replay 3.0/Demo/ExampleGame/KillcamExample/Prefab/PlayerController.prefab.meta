@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e5a9733e7c11d7c448caea69fcb73bc2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Prefab/PlayerController.prefab
+  uploadId: 780637

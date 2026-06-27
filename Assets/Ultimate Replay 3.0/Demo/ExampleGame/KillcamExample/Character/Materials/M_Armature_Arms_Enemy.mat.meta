@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6d2dcbf806a34214b960f5fd289cc950
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Character/Materials/M_Armature_Arms_Enemy.mat
+  uploadId: 780637

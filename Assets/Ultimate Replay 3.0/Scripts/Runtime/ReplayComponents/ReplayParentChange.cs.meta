@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 13bbc90d15c1c6f45b4929f2349599ca
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/ReplayComponents/ReplayParentChange.cs
+  uploadId: 780637

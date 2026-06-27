@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b71fae31e6c7d438e8566dc713e666, type: 3}
+  m_Name: sample (3)
+  m_EditorClassIdentifier: 
+  m_FormatVersion: 20231020
+  m_SplatCount: 430656
+  m_BoundsMin: {x: -0.33914948, y: -0.49860764, z: -0.28244781}
+  m_BoundsMax: {x: 0.35969543, y: 0.49887085, z: 0.27715683}
+  m_DataHash:
+    serializedVersion: 2
+    Hash: 68717db19440e2af9fd75ce5fa19f396
+  m_PosFormat: 2
+  m_ScaleFormat: 2
+  m_SHFormat: 3
+  m_ColorFormat: 2
+  m_PosData: {fileID: 4900000, guid: f460e1b07954c354b966916319f26d3b, type: 3}
+  m_ColorData: {fileID: 4900000, guid: 887bcacdb33fb154b875578676a12bcd, type: 3}
+  m_OtherData: {fileID: 4900000, guid: fbaf554ffa80c1c439fddb1cf9877431, type: 3}
+  m_SHData: {fileID: 4900000, guid: 345857a28b0d07d4185dbd0bf402d400, type: 3}
+  m_ChunkData: {fileID: 4900000, guid: dfd8cb354ea06d246b9dfbb1e4862bc0, type: 3}
+  m_Cameras: []

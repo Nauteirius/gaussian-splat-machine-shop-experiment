@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e6b6c05b88b8f924eb6bed85a294a288
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Editor/Inspector/ReplayBlendShapeInspector.cs
+  uploadId: 780637

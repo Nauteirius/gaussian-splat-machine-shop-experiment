@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 45cab13f65ccc9d4a9c3a0a6b550faa0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/Storage/Stream/Source/ReplayStreamSource_FromFile.cs
+  uploadId: 780637

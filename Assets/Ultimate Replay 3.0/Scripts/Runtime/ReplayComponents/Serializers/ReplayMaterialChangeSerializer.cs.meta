@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 54c300dc7cb1d184a9eb6722c4a5ed26
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/ReplayComponents/Serializers/ReplayMaterialChangeSerializer.cs
+  uploadId: 780637

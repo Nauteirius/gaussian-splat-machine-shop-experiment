@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 52f8d97ef519a3841b270dca4cd888e0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Editor/Inspector/ReplayRiggedHumanoidInspector.cs
+  uploadId: 780637

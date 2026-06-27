@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Base.unity
+    guid: 3756c356cc277f441938b27c854dfa41
+  - enabled: 1
+    path: Assets/DemoScene 1.unity
+    guid: e125b6634abaea245ab9c1da067298d9
+  - enabled: 1
+    path: Assets/ModelPlacement.unity
+    guid: c0987ccd5bc4cca459218b06e1a55ec8
+  - enabled: 1
+    path: Assets/Samples/XR Interaction Toolkit/2.6.4/Starter Assets/DemoScene.unity
+    guid: 319dafa5c80f29f428dc1e0d03f04177
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 7ff2e4f054c219841b81bb9f6430f744, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4fc615f7cdc249b47a7d1853583f415b, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: ba354aaaca2da3844968b5d6c6dcd314, type: 2}

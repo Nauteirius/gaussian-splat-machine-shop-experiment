@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 69389ca784de9bc47a4651a1decc3128
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Prefab/PlayerOverlay.prefab
+  uploadId: 780637

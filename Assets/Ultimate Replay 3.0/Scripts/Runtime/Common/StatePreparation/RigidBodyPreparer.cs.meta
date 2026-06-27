@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 3018225449667d643a13b27fdf7fe12d
+timeCreated: 1518531126
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/Common/StatePreparation/RigidBodyPreparer.cs
+  uploadId: 780637

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 307723fb89751194780ae28808488af3
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/GhostCarPrefabExample/UltimateReplay.GhostCarPrefabDemo.asmdef
+  uploadId: 780637

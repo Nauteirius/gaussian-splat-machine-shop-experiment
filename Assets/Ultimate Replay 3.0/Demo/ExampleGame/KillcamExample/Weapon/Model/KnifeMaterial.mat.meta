@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 54cd50a9c8880d444b50480d4aa85b54
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/KillcamExample/Weapon/Model/KnifeMaterial.mat
+  uploadId: 780637

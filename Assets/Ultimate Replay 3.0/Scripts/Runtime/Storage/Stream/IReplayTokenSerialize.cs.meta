@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0ac8a1f3933d2f84197cc6ec83c92d02
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Scripts/Runtime/Storage/Stream/IReplayTokenSerialize.cs
+  uploadId: 780637

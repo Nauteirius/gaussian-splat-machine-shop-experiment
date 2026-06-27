@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6e1b4854a981df24d8f59cc617d6267a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleScripts/Ex05_SimplePlayback.cs
+  uploadId: 780637

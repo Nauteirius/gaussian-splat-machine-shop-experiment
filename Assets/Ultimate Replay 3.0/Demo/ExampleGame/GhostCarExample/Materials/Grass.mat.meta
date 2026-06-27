@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: db61b3c563dc6aa45a973c456cfa219a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 261736
+  packageName: Ultimate Replay 3.0
+  packageVersion: 3.3.2
+  assetPath: Assets/Ultimate Replay 3.0/Demo/ExampleGame/GhostCarExample/Materials/Grass.mat
+  uploadId: 780637
